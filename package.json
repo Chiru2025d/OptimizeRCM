@@ -1,0 +1,27 @@
+{
+  "name": "optimize-rcm",
+  "version": "1.0.0",
+  "description": "OptimizeRCM - Workforce Control & Resource Management System",
+  "main": "backend/server.js",
+  "scripts": {
+    "setup": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "start": "npm run start:backend",
+    "start:backend": "cd backend && npm run start",
+    "start:frontend": "cd frontend && npm run dev",
+    "dev": "npm run dev:backend & npm run dev:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "build:all": "npm run build",
+    "serve": "cd frontend && npm run preview"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "rcm",
+    "workforce",
+    "attendance",
+    "management",
+    "access-control"
+  ]
+}
