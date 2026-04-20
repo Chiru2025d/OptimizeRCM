@@ -52,8 +52,12 @@ app.use((req, res) => {
   res.status(404).json({ message: 'Route not found' });
 });
 
-// Start server
-app.listen(PORT, () => {
-  console.log(`✓ Server running on http://localhost:${PORT}`);
-  console.log(`✓ API available at http://localhost:${PORT}/api`);
-});
+export default app;
+
+// Start server only for local/dev runtime.
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`✓ Server running on http://localhost:${PORT}`);
+    console.log(`✓ API available at http://localhost:${PORT}/api`);
+  });
+}
